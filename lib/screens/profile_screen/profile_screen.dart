@@ -119,7 +119,7 @@ class ProfileScreen extends StatelessWidget {
                           AppDimens.small.height,
                           ProfileItemInformation(
                             content: state.userProfileModel.userInfo.phone ??
-                                '09016981979',
+                                '09120000000',
                             icon: Assets.svg.smallUser,
                           ),
                         ],
